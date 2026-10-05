@@ -1,6 +1,6 @@
 # Use Case Diagram
 
-"""
+```UML
 @startuml
 left to right direction
 
@@ -76,11 +76,11 @@ Admin --> UC_OrderStatus
 Admin --> UC_PaymentStatus
 
 @enduml
-"""
+```
 
 # Class Diagram
 
-"""
+```UML
 @startuml
 
 class Category {
@@ -200,4 +200,4 @@ Order "1" -- "*" OrderItem
 Product "1" -- "*" OrderItem
 
 @enduml
-"""
+```
